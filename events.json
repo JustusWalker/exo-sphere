@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T04:44:17.811Z",
+  "generatedAt": "2026-12-08T15:58:19.971Z",
   "source": "eventbrite",
   "organizationId": "2988846143592",
   "spotlight": {
@@ -14,21 +14,21 @@
     "isSoldOut": false,
     "isPast": false,
     "theme": {
-      "fill": "#b1d85a",
-      "fillHover": "#9ec445",
+      "fill": "#afd859",
+      "fillHover": "#9cc444",
       "label": "#0a0a0a",
-      "accent": "#0558e5",
-      "ring": "#1e6bf9",
+      "accent": "#0a5be4",
+      "ring": "#1f6cf6",
       "needsRing": false,
       "measured": {
-        "labelLc": 75.44,
-        "objectRatio": 12.84,
+        "labelLc": 75.23,
+        "objectRatio": 12.79,
         "ringRatio": 4.53,
-        "hue": 124.2,
-        "lightnessShift": 0.154,
+        "hue": 124.9,
+        "lightnessShift": 0.156,
         "sourceAccents": [
-          "#0558e5",
-          "#82a61c"
+          "#0a5be4",
+          "#7fa51a"
         ],
         "extractionFellBack": false
       }
