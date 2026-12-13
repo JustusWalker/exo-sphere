@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:40:44.936Z",
+  "generatedAt": "2026-12-13T07:44:00.743Z",
   "source": "eventbrite",
   "organizationId": "2988846143592",
   "spotlight": {
@@ -11,8 +11,8 @@
     "url": "https://www.eventbrite.com/e/exo-010-tickets-2005521053458",
     "venue": "Krusch Ottawa",
     "poster": "posters/2005521053458.jpg",
-    "isSoldOut": false,
-    "isPast": false,
+    "isSoldOut": true,
+    "isPast": true,
     "theme": {
       "fill": "#b1d85a",
       "fillHover": "#9ec445",
